@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meine Wochenplanung</title>
+<style>
+body {
+    background-color: #FDF4F9; /* very light pastel pink */
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+.header {
+    background-color: #FBD6E5; /* pastel pink header */
+    color: #9C4270;
+    text-align: center;
+    padding: 20px;
+    font-size: 28px;
+    font-weight: bold;
+}
+.daily-tasks {
+    margin: 20px;
+    background-color: #FAE7F1;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.daily-tasks h3 {
+    margin-top: 0;
+    color: #9C4270;
+}
+.daily-tasks ul {
+    list-style: none;
+    padding-left: 0;
+}
+.daily-tasks li {
+    margin: 6px 0;
+    display: flex;
+    align-items: center;
+}
+.daily-tasks input {
+    margin-right: 8px;
+}
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.day-card {
+    background-color: #FFEFF5; /* card pastel */
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    margin: 10px;
+    padding: 15px;
+    width: 280px;
+}
+.day-card h2 {
+    text-align: center;
+    margin-top: 0;
+    color: #9C4270;
+    font-size: 20px;
+}
+.day-card ul {
+    list-style: none;
+    padding-left: 0;
+}
+.day-card li {
+    margin: 6px 0;
+    display: flex;
+    align-items: flex-start;
+}
+.day-card input {
+    margin-right: 8px;
+}
+.footer {
+    text-align: center;
+    font-size: 12px;
+    color: #666;
+    margin: 20px 0;
+}
+</style>
+</head>
+<body>
+<div class="header">Meine Wochenplanung</div>
+
+<div class="daily-tasks">
+    <h3>Tägliche Aufgaben</h3>
+    <ul>
+        <li><input type="checkbox">3–4 Liter Wasser trinken</li>
+        <li><input type="checkbox">1 Kapitel lesen</li>
+        <li><input type="checkbox">Fortschrittsfoto</li>
+        <li><input type="checkbox">Spaziergang (ca. 20–45 min)</li>
+    </ul>
+</div>
+
+<div class="container">
+    <div class="day-card">
+        <h2>Montag</h2>
+        <ul>
+            <li><input type="checkbox">09:00–11:00 Sport</li>
+            <li><input type="checkbox">11:00–12:00 Kochen &amp; Essen</li>
+            <li><input type="checkbox">12:00–16:00 Arbeit (4 h)</li>
+            <li><input type="checkbox">16:00–16:30 Haushalt</li>
+            <li><input type="checkbox">16:30–17:00 Spaziergang</li>
+            <li><input type="checkbox">Abends: Lesen &amp; Freizeit</li>
+        </ul>
+    </div>
+    <div class="day-card">
+        <h2>Dienstag</h2>
+        <ul>
+            <li><input type="checkbox">07:20–08:05 Pendeln</li>
+            <li><input type="checkbox">08:00–12:00 Uni</li>
+            <li><input type="checkbox">12:00–12:45 Heimweg</li>
+            <li><input type="checkbox">12:45–13:30 Essen</li>
+            <li><input type="checkbox">13:30–17:30 Arbeit (4 h)</li>
+            <li><input type="checkbox">17:30–18:00 Haushalt</li>
+            <li><input type="checkbox">Abends: Lesen</li>
+        </ul>
+    </div>
+    <div class="day-card">
+        <h2>Mittwoch</h2>
+        <ul>
+            <li><input type="checkbox">07:20–08:05 Pendeln</li>
+            <li><input type="checkbox">08:00–12:00 Uni</li>
+            <li><input type="checkbox">12:00–12:45 Heimweg</li>
+            <li><input type="checkbox">12:45–13:30 Essen</li>
+            <li><input type="checkbox">13:30–17:30 Arbeit (4 h)</li>
+            <li><input type="checkbox">17:30–18:15 Kochen / Pause</li>
+            <li><input type="checkbox">18:15–19:45 Lernen</li>
+            <li><input type="checkbox">19:45–20:15 Haushalt (Wäsche)</li>
+            <li><input type="checkbox">20:15–20:30 Lesen</li>
+        </ul>
+    </div>
+    <div class="day-card">
+        <h2>Donnerstag</h2>
+        <ul>
+            <li><input type="checkbox">07:20–08:05 Pendeln</li>
+            <li><input type="checkbox">08:00–12:00 Uni</li>
+            <li><input type="checkbox">12:00–12:45 Heimweg</li>
+            <li><input type="checkbox">12:45–13:30 Essen</li>
+            <li><input type="checkbox">13:30–17:30 Arbeit (4 h)</li>
+            <li><input type="checkbox">17:30–18:15 Kochen</li>
+            <li><input type="checkbox">18:15–19:45 Lernen</li>
+            <li><input type="checkbox">19:45–20:15 Haushalt (Boden)</li>
+            <li><input type="checkbox">20:15–20:30 Lesen</li>
+        </ul>
+    </div>
+    <div class="day-card">
+        <h2>Freitag</h2>
+        <ul>
+            <li><input type="checkbox">08:30–09:00 Spaziergang</li>
+            <li><input type="checkbox">09:00–13:00 Arbeit (4 h)</li>
+            <li><input type="checkbox">13:00–14:00 Essen</li>
+            <li><input type="checkbox">14:00–16:00 Sport (2 h)</li>
+            <li><input type="checkbox">16:00–16:30 Haushalt</li>
+            <li><input type="checkbox">17:00–18:00 Lernen</li>
+            <li><input type="checkbox">Abends: Lesen &amp; Freizeit</li>
+        </ul>
+    </div>
+    <div class="day-card">
+        <h2>Samstag</h2>
+        <ul>
+            <li><input type="checkbox">10:00–11:00 Einkauf</li>
+            <li><input type="checkbox">11:00–12:00 Wochenputz / Haushalt</li>
+            <li><input type="checkbox">12:00–13:00 Essen</li>
+            <li><input type="checkbox">13:00–14:00 Spaziergang oder lockerer Sport</li>
+            <li><input type="checkbox">Rest des Tages: frei &amp; Lesen</li>
+        </ul>
+    </div>
+    <div class="day-card">
+        <h2>Sonntag</h2>
+        <ul>
+            <li><input type="checkbox">09:30–10:00 Spaziergang</li>
+            <li><input type="checkbox">10:00–11:00 Lernen</li>
+            <li><input type="checkbox">11:00–12:00 Meal Prep</li>
+            <li><input type="checkbox">15:00–15:30 Haushalt / Reset</li>
+            <li><input type="checkbox">Später: Lesen &amp; Wochenplanung</li>
+        </ul>
+    </div>
+</div>
+
+<div class="footer">© 2025 Deine persönliche Wochenplanung</div>
+</body>
+</html>
